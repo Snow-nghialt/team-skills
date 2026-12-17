@@ -73,5 +73,12 @@
     "author": "nghialt - cử cao đẹp",
     "img": "img/lamtexture_hoidz.jpg",
     "desc_full": "Làm texture cho model game 3D (thuyền, súng, cổng thành, nhà bến...) ngay trong TextureCraft (project .tcraft), điều khiển bằng CLI, kênh JSON hoặc MCP, kèm Blender và Codex (image_gen). Tô màu theo vùng, dựng layer fill/mask/generator, vẽ atlas UV bằng script, tạo swatch ván/dây/viền, tách mesh theo vùng, bake/reimport, kiểm tra từng miếng UV rồi xuất baseColor. Gọi bằng cách nói \"làm texture\", \"tô màu\", \"chỉnh texture theo concept\", \"TextureCraft\" hoặc /lamtexture_hoidz."
+  },
+  {
+    "name": "setship_hoidz",
+    "title": "/setship_hoidz",
+    "desc": "Setup CannonSlot cho ship skin bản _new trong Unity (project pirate-wars) bằng UnityMCP - đặt CannonSlot làm con của mesh osung gốc, clone mesh osung + slot sang các bản mirror (scale -1) với đúng sl…",
+    "needs": [],
+    "author": "hoidz"
   }
 ]

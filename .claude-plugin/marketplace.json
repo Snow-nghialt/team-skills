@@ -35,6 +35,11 @@
       "description": "Lets the lead choose which AI model runs each task of the 3D Automation - Dangpbh pipeline (GPT image model for concepts, Claude model and effort for 3D work, Claude or GPT model for skill creation a…"
     },
     {
+      "name": "setship-hoidz",
+      "source": "./plugins/setship_hoidz",
+      "description": "Setup CannonSlot cho ship skin bản _new trong Unity (project pirate-wars) bằng UnityMCP - đặt CannonSlot làm con của mesh osung gốc, clone mesh osung + slot sang các bản mirror (scale -1) với đúng sl…"
+    },
+    {
       "name": "tb-hoidz",
       "source": "./plugins/tb-hoidz",
       "description": "Texture existing Blender game models with palette-strip gradient UV mapping from a concept image. Use only when the user explicitly invokes /tb-hoidz, $tb-hoidz or tb-hoidz. Do not trigger for generic"
