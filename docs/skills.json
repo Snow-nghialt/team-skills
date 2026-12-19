@@ -79,6 +79,7 @@
     "title": "/setship_hoidz",
     "desc": "Setup CannonSlot cho ship skin bản _new trong Unity (project pirate-wars) bằng UnityMCP - đặt CannonSlot làm con của mesh osung gốc, clone mesh osung + slot sang các bản mirror (scale -1) với đúng sl…",
     "needs": [],
-    "author": "hoidz"
+    "author": "hoidz",
+    "img": "img/setship_hoidz.jpg"
   }
 ]
